@@ -1,5 +1,5 @@
 # JavaWiki
-可以管理专栏,支持无限级树文章的wiki知识库系统test
+可以管理专栏,支持无限级树文章的wiki知识库系统
 
 使用Spring Boot + Vue3 & Ant Design Vue 搭建
 

@@ -1,0 +1,16 @@
+# mysql
+mysql:
+  host: 192.168.150.101
+  port: 3306
+  database: java_wiki
+  username: root
+  password: 123456
+
+# redis
+redis:
+  host: 192.168.150.101
+  port: 6379
+
+# es
+es:
+  uri: 192.168.150.101:9200
